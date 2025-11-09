@@ -19,7 +19,7 @@ And you want to activate Donkey Kong, then you'll create a file named `Donkey Ko
 
 How you do this is up to you, but is really outside the scope of this walkthrough. Stream Decks can do this with a [plugin](https://github.com/BarRaider/streamdeck-textfiletools?tab=readme-ov-file). If you need more guidance beyond this, you'll unfortunately have to look elsewhere:
 
-* I imagine any stream bots that runs locally can do this. [Firebot](https://firebot.app/) and [Mix It Up] are good places to start with helpful Discord communities to get you started.
+* I imagine any stream bots that runs locally can do this. [Firebot](https://firebot.app/) and [Mix It Up](https://mixitupapp.com/) are good places to start with helpful Discord communities to get you started.
 * SAMMI can also do this, but it much less user friendly. I imagine if you know how to use SAMMI you're not reading this part of the walkthrough.
 * I do not think any cloud-based bots can do this, as it requires making a file on your local computer without any human interaction.
 
