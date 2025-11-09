@@ -1,6 +1,10 @@
-## If you're using XML files remember to save the .XML file in the Shuffler's `games` directory!`
+## TLDR:
 
-You can move it into Storage after you save it, but you have to initially save it in the Games folder in order for the file to find your, well, other files.
+A) The file you put into `storage` is the file you use with the `File >> Open` dialog box.  E.G., `Playstation1Game.cue` or `Bundled MAME Game.xml`. Everything else (e.g. `Playstation1Game.bin` or `Mame Game.chd`) goes into the Shuffler's `games` directory.
+B) Unless you're using XML files then just put the XML file into `storage` and don't move the other files after you make your XML file!
+C) If you make an XML file, **YOU HAVE TO SAVE IT IN THE SHUFFLER'S `GAMES` FOLDER!** You can move it into Storage after you save it, but you have to initially save it in the Games folder in order for the file to find your, well, other files.
+
+If you need more help, read on.
 
 ## Disc-based games
 
