@@ -23,7 +23,6 @@ How you do this is up to you, but is really outside the scope of this walkthroug
 * SAMMI can also do this, but it much less user friendly. I imagine if you know how to use SAMMI you're not reading this part of the walkthrough.
 * I do not think any cloud-based bots can do this, as it requires making a file on your local computer without any human interaction.
 
-
 ## How to use -- Step By Step
 
 **1) Put all of your "Temporary Goods" games into the Storage folder**
@@ -40,7 +39,7 @@ Now you can click on "Enable." There is only one option at this time -- whether 
 
 Just, uh, start playing!
 
-**4) Trigger the plugin**
+**4) Trigger the plugin** as needed.
 
 See the section above if you need more help.
 
@@ -58,3 +57,7 @@ If you need to add a "completed" Temporary Good to the game list for a second (o
 Either A) set everything up as above, but create the trigger files before you start playing, or B) add your Temporary Good game TO the Shuffler's `games` folder, but **rename the game**.
 
 The plugin keeps track of games by using the `_TempGoods_` prefix, so if you want, say, `Donkey Kong.nes` to be a Temporary Goods game, but you want it in the game list at the start, put it in your `games` folder with the name `_TempGoods_Donkey Kong.nes`.
+
+## Disc-based, Multi-Disc, or Arcade games
+
+Read [here](https://github.com/SushiKishi/plugins-and-mods-for-bizhawk-shuffler-2/wiki/Temporary-Goods-%E2%80%90-Disc%E2%80%90Based,-MAME,-and-Multi%E2%80%90Disc-games).
