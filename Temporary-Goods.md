@@ -12,10 +12,10 @@
 
 <goes here>
 
-#Troubleshooting
+# Troubleshooting
 
 <goes here>
 
-#FAQ
+# Bugs / Issues / Contact
 
 <goes here>
