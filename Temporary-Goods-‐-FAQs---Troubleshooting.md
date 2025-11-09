@@ -5,7 +5,7 @@ If you only see this message once, even one per individual game, you can *probab
 
 ## Something Something Multi-Disc, Multi-File games.
 
-See either the official Bizhawk Shuffler 2 FAQ or my walkthrough here.
+Go [here](https://github.com/SushiKishi/plugins-and-mods-for-bizhawk-shuffler-2/wiki/Temporary-Goods-%E2%80%90-Disc%E2%80%90Based,-MAME,-and-Multi%E2%80%90Disc-games).
 
 
 ## It ain't workin'
