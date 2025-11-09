@@ -26,29 +26,29 @@ How you do this is up to you, but is really outside the scope of this walkthroug
 
 ## How to use -- Step By Step
 
-### 1) Put all of your "Temporary Goods" games into the Storage folder
+**1) Put all of your "Temporary Goods" games into the Storage folder**
 
 The TempGoods folder that comes with the plugin has two folders. `Storage` is just that -- where you store the games you want to play temporarily, and where the plugin will return them to when you're done playing with them.
 
-### 2) Enable the plugin
+**2) Enable the plugin**
 
 When you launch the shuffler, the initial setup screen will have a "Setup Plugins" button. Click this, then choose Temporary Goods from the drop down menu and click "Select."
 
 Now you can click on "Enable." There is only one option at this time -- whether or not you want "debugging" messages to appear in the console. Generally, you do not need this enabled.  If you're having a hard time getting something to work, and want to try to figure out why, you can enable this.
 
-### 3) Start playing!
+**3) Start playing!**
 
 Just, uh, start playing!
 
-### 4) Trigger the plugin
+**4) Trigger the plugin**
 
 See the section above if you need more help.
 
-### 5) Finish your Temporary Game!
+**5) Finish your Temporary Game!**
 
 When you're done with the incentive, simply mark the game as complete the way you do any other game in the Bizhawk Shuffler.
 
-### 6) Repeat steps 4 and 5 as needed.
+**6) Repeat steps 4 and 5 as needed.**
 
 If you need to add a "completed" Temporary Good to the game list for a second (or more) playthrough, simply trigger the plugin again like you did in step 4.
 
